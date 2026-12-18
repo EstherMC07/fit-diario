@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sesiones - FitDiario</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+
+    <!-- CSS interno: solo afecta a esta página -->
+    <style>
+        table,
+        th,
+        td {
+            border: 1px solid black;
+            border-collapse: collapse;
+        }
+
+        td,
+        th {
+            padding: 20px;
+        }
+
+        /* Colores para que se vean las partes de la tabla 2 */
+        thead {
+            background-color: rgb(232, 39, 39);
+        }
+
+        .empuje {
+            background-color: rgb(57, 223, 146);
+        }
+
+        .pierna {
+            background-color: rgb(179, 57, 223);
+        }
+
+        tfoot {
+            background-color: lightgray;
+        }
+
+        /* Colores de la tabla 1 (selector de identificador) */
+        #horario th {
+            background-color: lightblue;
+        }
+
+        #horario td {
+            background-color: lightyellow;
+        }
+
+        caption {
+            font-size: 24px;
+            font-weight: bold;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Sesiones</h1>
+    </header>
+
+    <nav>
+        <ul class="menu-nav">
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="sobre-el-proyecto.html">Sobre el proyecto</a></li>
+            <li><a href="registrar.html">Registrar sesión</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- TABLA 1: fusión de columnas (colspan) y de filas (rowspan) -->
+        <table id="horario" style="width: 40%; margin: 20px auto;">
+            <tr>
+                <th colspan="3">ENTRENAMIENTO</th>
+            </tr>
+
+            <tr>
+                <th>DÍA</th>
+                <th>MAÑANA</th>
+                <th>TARDE</th>
+            </tr>
+
+            <tr>
+                <td>LUNES</td>
+                <td>PIERNA</td>
+                <td>CARDIO</td>
+            </tr>
+
+            <tr>
+                <td>MIÉRCOLES</td>
+                <td>PECHO Y HOMBRO</td>
+                <td>DESCANSO</td>
+            </tr>
+
+            <tr>
+                <td>VIERNES</td>
+                <td>ESPALDA Y BÍCEPS</td>
+                <td>MOVILIDAD</td>
+            </tr>
+
+            <tr>
+                <td>SÁBADO</td>
+                <td>DESCANSO</td>
+                <td rowspan="2">DESCANSO</td>
+            </tr>
+
+            <tr>
+                <td>DOMINGO</td>
+                <td>FULL BODY</td>
+            </tr>
+        </table>
+
+        <!-- TABLA 2: thead, varios tbody y tfoot -->
+        <table style="margin: 20px auto;">
+            <caption>Muestra de Entrenamiento y Cargas</caption>
+
+            <thead>
+                <tr>
+                    <th>Ejercicio</th>
+                    <th>Series</th>
+                    <th>Kg</th>
+                </tr>
+            </thead>
+
+            <tbody class="empuje">
+                <tr>
+                    <td>Press banca</td>
+                    <td>4</td>
+                    <td>40</td>
+                </tr>
+                <tr>
+                    <td>Press militar</td>
+                    <td>3</td>
+                    <td>20</td>
+                </tr>
+                <tr>
+                    <td>Remo con barra</td>
+                    <td>3</td>
+                    <td>45</td>
+                </tr>
+            </tbody>
+
+            <tbody class="pierna">
+                <tr>
+                    <td>Sentadilla</td>
+                    <td>4</td>
+                    <td>50</td>
+                </tr>
+                <tr>
+                    <td>Prensa</td>
+                    <td>3</td>
+                    <td>80</td>
+                </tr>
+            </tbody>
+
+            <tfoot>
+                <tr>
+                    <td colspan="2">Total de ejercicios</td>
+                    <td>5</td>
+                </tr>
+            </tfoot>
+        </table>
+
+        <!-- Sección del vídeo de movilidad -->
+        <section id="movilidad">
+            <h2>Rutina de movilidad</h2>
+            <p><strong>Movilidad Cuerpo Completo</strong> con Ana Galeote (<q>PhysioWods</q>).</p>
+            <p><a href="https://www.youtube.com/watch?v=vOeyCmY8Uzc" target="_blank">Ver el vídeo en YouTube</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 FitDiario</p>
+    </footer>
+</body>
+
+</html>

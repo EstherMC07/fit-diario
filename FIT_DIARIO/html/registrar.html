@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Registrar Sesión - FitDiario</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+
+<body>
+    <header>
+        <h1>Registrar Nueva Sesión</h1>
+    </header>
+
+    <nav>
+        <ul class="menu-nav">
+            <li><a href="../index.html">Volver al inicio</a></li>
+            <li><a href="sesiones.html">Ver Sesiones</a></li>
+            <li><a href="sobre-el-proyecto.html">Sobre el proyecto</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Registrar sesión</h2>
+            <form action="#" method="post">
+                <label for="sensacion">Sensación del entrenamiento:</label>
+                <select id="sensacion" name="sensacion">
+                    <option value="1">1 - Muy insatisfecho</option>
+                    <option value="2">2 - Insatisfecho</option>
+                    <option value="3">3 - Normal</option>
+                    <option value="4">4 - Satisfecho</option>
+                    <option value="5">5 - Muy satisfecho</option>
+                </select>
+
+                <p>Enfoque de la sesión</p>
+
+                <input type="radio" id="fuerza" name="enfoque" value="fuerza">
+                <label for="fuerza">Fuerza</label><br>
+
+                <input type="radio" id="hipertrofia" name="enfoque" value="hipertrofia">
+                <label for="hipertrofia">Hipertrofia</label><br>
+
+                <input type="radio" id="resistencia" name="enfoque" value="resistencia">
+                <label for="resistencia">Resistencia</label><br>
+
+                <input type="radio" id="movilidad" name="enfoque" value="movilidad">
+                <label for="movilidad">Movilidad</label><br>
+
+                <input type="radio" id="cardio" name="enfoque" value="cardio">
+                <label for="cardio">Cardio</label><br>
+
+                <p>Equipamiento utilizado:</p>
+
+                <input type="checkbox" id="mancuernas" name="equipo" value="mancuernas">
+                <label for="mancuernas">Mancuernas</label><br>
+
+                <input type="checkbox" id="barras" name="equipo" value="barras">
+                <label for="barras">Barras</label><br>
+
+                <input type="checkbox" id="maquinas" name="equipo" value="maquinas">
+                <label for="maquinas">Máquinas</label><br>
+
+                <input type="checkbox" id="peso-corporal" name="equipo" value="peso corporal">
+                <label for="peso-corporal">Peso Corporal</label><br>
+
+                <p><button type="submit">Guardar sesión</button></p>
+                <p><button type="reset">Borrar</button></p>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 FitDiario</p>
+    </footer>
+
+</body>
+
+</html>

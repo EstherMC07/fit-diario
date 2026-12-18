@@ -1,0 +1,59 @@
+/* Selector de etiqueta: estilos generales y modelo de cajas */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    color: #222222;
+    margin: 0;
+    padding: 0;
+}
+
+header, footer {
+    background-color: #2c3e50;
+    color: #ffffff;
+    padding: 15px;
+    margin: 10px;
+    border: 2px solid #1a252f;
+}
+
+/* Selector de clase: menú de navegación */
+.menu-nav {
+    list-style: none;
+    background-color: #34495e;
+    padding: 10px;
+    margin: 10px;
+    border: 1px solid #1a252f;
+}
+
+.menu-nav li {
+    display: inline-block;
+    margin-right: 15px;
+}
+
+.menu-nav a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/* Selector de identificador: sección principal de artículos */
+#articulos {
+    padding: 10px;
+    margin: 10px;
+}
+
+/* Selector de etiqueta: estilos para los artículos y modelo de cajas */
+article {
+    background-color: #ffffff;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #cccccc;
+}
+
+/* Lista desordenada en artículos con viñeta cuadrada */
+article ul {
+    list-style-type: square;
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+}

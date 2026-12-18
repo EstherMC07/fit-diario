@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <!-- para tildes y eñes -->
+    <meta charset="UTF-8">
+    <title>FitDiario</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <!-- Header: Título del sitio web -->
+    <header>
+        <h1>FitDiario</h1>
+    </header>
+
+    <!-- Menú que contiene los tres tipos de enlaces obligatorios -->
+    <nav>
+        <ul class="menu-nav">
+            <!-- 1. Enlace interno (ancla a la sección de artículos dentro de la misma página) -->
+            <li><a href="#articulos">Artículos</a></li>
+
+            <!-- 2. Enlace local (a otra página del propio proyecto web) -->
+            <li><a href="html/sobre-el-proyecto.html">Sobre el proyecto</a></li>
+            <li><a href="html/sesiones.html">Sesiones</a></li>
+            <li><a href="html/registrar.html">Registrar sesión</a></li>
+
+            <!-- 3. Enlace externo (a una web de referencia externa, abre en pestaña nueva con target="_blank") -->
+            <li><a href="https://powerexplosive.com" target="_blank">Portal Fitness (Powerexplosive)</a></li>
+        </ul>
+    </nav>
+
+    <!-- Contenido de la pagina -->
+    <main>
+        <!-- Sección de Audio Ambiental -->
+        <section>
+            <h2>Ambiente Musical</h2>
+            <audio controls loop>
+                <source src="audio/lofi.mp3" type="audio/mpeg">
+                Tu navegador no soporta la reproducción de audio.
+            </audio>
+        </section>
+
+        <!-- Seccion de los articulos: Agrupa los tres bloques temáticos -->
+        <section id="articulos">
+            <h2>Artículos</h2>
+
+            <!-- ARTÍCULO 1: Recomposición corporal (Incluye imagen redimensionada y lista de definición <dl>) -->
+            <article id="articulo1">
+                <h3>Qué es la recomposición corporal</h3>
+                <p>La recomposición corporal es el proceso de cambiar lo que hay dentro de tu cuerpo sin que
+                    necesariamente cambie el número que ves en la báscula. Imagina que pesas 80 kg. En lugar de
+                    adelgazar y pasar a pesar 60 kg (perdiendo tanto músculo como grasa por el camino), lo que buscas es
+                    mantenerte en esos 80 kg o hacer un cambio muy sutil, pero restando grasa y sumando músculo. Como el
+                    músculo ocupa menos espacio que la grasa (aunque pese lo mismo), el resultado es que tu cuerpo se ve
+                    más tonificado, tu ropa te queda diferente y tu aspecto cambia por completo, aunque la báscula
+                    apenas se mueva. Consiste exactamente en eso, ganar músculo y perder grasa a la vez.</p>
+
+                <!-- leyenda obligatoria -->
+                <figure>
+                    <img src="imagenes/recomposicion.jpg" width="450"
+                        alt="Dos cuerpos de 80 kg: uno con más masa muscular y otro con más masa grasa, con el porcentaje de grasa, músculo, hueso y agua de cada uno">
+                    <figcaption>Mismo peso, distinta composición corporal. <small>Imagen generada con IA.</small>
+                    </figcaption>
+                </figure>
+
+                <!-- Lista de definición obligatoria (<dl>, <dt>, <dd>) -->
+                <dl>
+                    <dt>Serie</dt>
+                    <dd>Un bloque de repeticiones seguidas de un ejercicio.</dd>
+                    <dt>Repetición</dt>
+                    <dd>Cada vez que haces el movimiento completo.</dd>
+                    <dt>RIR</dt>
+                    <dd>Siglas de repeticiones en reserva; cuántas te habrían quedado antes de no poder más.</dd>
+                </dl>
+
+                <footer>
+                    <p>Publicado el 2 de noviembre de 2026</p>
+                </footer>
+            </article>
+
+            <!-- ARTÍCULO 2: Cómo registrar una sesión (Incluye lista desordenada <ul>) -->
+            <article id="articulo2">
+                <h3>Paso a paso para registrar una sesión de entrenamiento</h3>
+                <p>Anotar cada entrenamiento de forma precisa es la clave para aplicar una sobrecarga progresiva real.
+                    Asegúrate de registrar los siguientes datos en cada sesión:</p>
+                <figure>
+                    <img src="imagenes/registro.jpg"
+                        alt="Cuaderno de espiral abierto con un entrenamiento anotado, junto a unas mancuernas y un bolígrafo sobre el suelo de un gimnasio"
+                        width="500">
+                    <figcaption>Anotar cada sesión es la base de mejorar. <small>Imagen generada con IA.</small>
+                    </figcaption>
+                </figure>
+
+                <!-- Lista desordenada obligatoria (<ul>) -->
+                <ul>
+                    <li><strong>Ejercicio:</strong> Nombre exacto del movimiento realizado.</li>
+                    <li><strong>Carga:</strong> El peso exacto utilizado en kilogramos.</li>
+                    <li><strong>Series y repeticiones:</strong> El número total de bloques y repeticiones completadas.
+                    </li>
+                    <li><strong>RIR o RPE:</strong> El grado de esfuerzo percibido al finalizar cada serie.</li>
+                </ul>
+
+                <footer>
+                    <p>Publicado el 2 de noviembre de 2026</p>
+                </footer>
+            </article>
+            <!-- ARTÍCULO 3: Cómo evaluar tu progreso corporal (Incluye lista ordenada <ol>) -->
+            <article id="articulo3">
+                <h3>Cómo evaluar tu progreso sin obsesionarte con la báscula</h3>
+                <p>El peso es solo un dato más dentro de la recomposición corporal. Para medir tu evolución de forma
+                    objetiva, tras los pasos I y II (elegir un día fijo de la semana y medirte siempre a la misma
+                    hora), continúa así:</p>
+                <figure>
+                    <img src="imagenes/progreso.jpg"
+                        alt="Infografía con cuatro pilares para medir el progreso: cinta métrica, cámara, pesas y báscula"
+                        width="700">
+                    <figcaption>La báscula es solo un dato más. <small>Imagen generada con IA.</small></figcaption>
+                </figure>
+
+                <!-- Lista ordenada obligatoria (<ol>) para mostrar un proceso secuencial -->
+                <ol type="I" start="3">
+                    <li>Toma fotografías con la misma luz y postura cada 2 o 4 semanas.</li>
+                    <li>Mide tus perímetros corporales (cintura, cadera, muslo y brazo).</li>
+                    <li>Evalúa tu rendimiento en el gimnasio (fuerza y resistencia).</li>
+                    <li>Registra la media semanal de tu peso corporal en ayunas.</li>
+                </ol>
+
+                <footer>
+                    <p>Publicado el 2 de noviembre de 2026</p>
+                </footer>
+            </article>
+
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 FitDiario</p>
+    </footer>
+</body>
+
+</html>
